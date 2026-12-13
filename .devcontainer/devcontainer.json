@@ -1,7 +1,11 @@
 {
   "name": "Local AI Codespace",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "features": {},
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  },
   "postCreateCommand": "curl -fsSL https://ollama.com/install.sh | sh",
   "forwardPorts": [11434],
   "portsAttributes": {
