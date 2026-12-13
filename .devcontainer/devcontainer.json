@@ -1,0 +1,15 @@
+{
+  "name": "Local AI Codespace",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {},
+  "postCreateCommand": "curl -fsSL https://ollama.com/install.sh | sh",
+  "forwardPorts": [11434],
+  "portsAttributes": {
+    "11434": { "label": "Ollama", "onAutoForward": "silent" }
+  },
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "32gb"
+  }
+}
